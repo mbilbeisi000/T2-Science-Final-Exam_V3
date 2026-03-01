@@ -1,0 +1,5 @@
+{
+  "name": "Science Final Exam",
+  "description": "A comprehensive science quiz application covering multiple topics including Ecosystems, Physical Properties, and Electricity.",
+  "requestFramePermissions": ["microphone"]
+}
